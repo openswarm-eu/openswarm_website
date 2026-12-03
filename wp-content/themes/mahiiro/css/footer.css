@@ -1,0 +1,83 @@
+/*--------------------------------------------------------------
+## FOOTER
+--------------------------------------------------------------*/
+
+.site-footer {
+	margin-top: auto;
+	background-color: #ccc;
+}
+
+.footer-container {
+	padding-left: 5px;
+	padding-right: 5px;
+}
+
+.site-footer ul {
+	list-style: none;
+	padding-left: 0;
+}
+
+/* Site widget */ 
+
+.footer-widgets > div {
+	flex-basis: 100%;
+	padding: 0 15px;
+}
+/* Siteinfo */ 
+
+.site-footer .site-info {
+	padding: 20px 0;
+	display: -webkit-flex;
+	display: -moz-flex;
+	display: -ms-flex;
+	display: -o-flex;
+	display: flex;
+	justify-content: center;
+	font-size: 1.2rem;
+}
+
+.site-footer .site-info ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	display: -webkit-flex;
+	display: -moz-flex;
+	display: -ms-flex;
+	display: -o-flex;
+	display: flex;
+}
+
+.site-footer .site-info ul a {
+	display: inline-block;
+	padding: 0 4px;
+}
+
+@media screen and (min-width: 767px) {
+	.footer-widgets {
+		padding: 45px 0 30px;
+		display: -webkit-flex;
+		display: -moz-flex;
+		display: -ms-flex;
+		display: -o-flex;
+		display: flex;
+	}
+}
+
+@media screen and (max-width: 992px) and (min-width: 767px) {
+	.footer-widgets {
+		-webkit-flex-wrap: wrap;
+		-moz-flex-wrap: wrap;
+		-ms-flex-wrap: wrap;
+		-o-flex-wrap: wrap;
+		flex-wrap: wrap;
+	}
+	.footer-widgets > div {
+		max-width: 50%;
+	}
+}
+
+@media screen and (max-width: 767px) {
+	.footer-widgets > div {
+		margin: 10px 0;
+	}
+}

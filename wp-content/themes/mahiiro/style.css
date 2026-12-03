@@ -1,0 +1,26 @@
+/*!
+Theme Name: Mahii Conception
+Theme URI: http://mahii.pro/
+Author: Mahii Conception
+Author URI: https://mahii-conception.com
+Description: Description
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: LICENSE
+Text Domain: mahiiro
+Tags: custom-background, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+
+*/
+
+/*--------------------------------------------------------------
+>>> CSS
+----------------------------------------------------------------*/
+@import url(css/variables.css);
+@import url(css/base.css);
+@import url(css/layout.css);
+@import url(css/typography.css);
+@import url(css/form.css);
+@import url(css/header.css);
+@import url(css/footer.css);
+
+/* DO NOT WRITE CSS HERE */

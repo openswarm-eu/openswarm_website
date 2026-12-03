@@ -1,0 +1,246 @@
+/*--------------------------------------------------------------
+## Header
+--------------------------------------------------------------*/
+
+#masthead {
+	position: sticky;
+	left: 0;
+	right: 0;
+	top: 0;
+	z-index: 25;
+	background-color: #fff;
+}
+
+.header-container {
+	display: -webkit-flex;
+	display: -moz-flex;
+	display: -ms-flex;
+	display: -o-flex;
+	display: flex;
+	justify-content: space-between;
+	-ms-align-items: center;
+	align-items: center;
+	padding: 20px;
+}
+
+.site-branding {
+	max-width: 65%;
+}
+
+@media screen and (min-width: 782px) {
+	.admin-bar #masthead {
+		top: 32px;
+	}
+}
+
+@media screen and (max-width: 781px) {
+	html body #wpadminbar {
+		display: none !important;
+	}
+}
+
+/*--------------------------------------------------------------
+## Menus
+--------------------------------------------------------------*/
+
+.main-navigation ul {
+	list-style: none;
+	margin: 0;
+	padding-left: 0;
+}
+
+.main-navigation li {
+	position: relative;
+}
+
+/* SUB-MENUS */
+.main-navigation ul ul {
+}
+
+.main-navigation ul li:hover > ul,
+.main-navigation ul li.focus > ul {
+	left: auto;
+}
+
+.main-navigation ul ul a {
+	border-bottom: 1px solid rgba(0,0,0,0.1);
+}
+
+/* SUB-SUB-MENUS */
+.main-navigation ul ul ul {
+	left: -999em;
+	top: 0;
+}
+
+.main-navigation ul ul li:hover > ul {
+	left: 100%;
+}
+
+/* LINKS */
+.main-navigation a {
+	display: block;
+	padding: 15px 30px;
+	text-decoration: none;
+}
+
+/* TOGGLE MOBILE MENU */
+.toggled .main-navigation .menu {
+	transform: translateX(0);
+	pointer-events: auto;
+}
+
+.menu-toggle {
+	display: block;
+	position: relative;
+	z-index: 12;
+	background: none;
+	border: 0;
+	height: 14px;
+	width: 20px;
+	padding: 0;
+	cursor: pointer;
+}
+
+.menu-toggle:focus {
+	outline: none;
+}
+
+.menu-toggle span {
+	display: block;
+	position: absolute;
+	left: 0;
+	right: 0;
+	height: 1px;
+	background-color: #0B0B0B;
+	transition: all 0.4s;
+	transform: rotate(0);
+	opacity: 1;
+}
+
+.menu-toggle span:first-child {
+	top: 0;
+}
+
+.menu-toggle span:nth-child(2) {
+	top: 7px;
+}
+
+.menu-toggle span:last-child {
+	top: 13px;
+}
+
+.toggled .menu-toggle span:first-child {
+	top: 10px;
+	transform: rotate(45deg);
+	background-color: #fff;
+}
+
+.toggled .menu-toggle span:nth-child(2) {
+	opacity: 0;
+}
+
+.toggled .menu-toggle span:last-child {
+	top: 10px;
+	transform: rotate(-45deg);
+	background-color: #fff;
+}
+
+/* ===== MOBILE NAV ===== */
+@media screen and (max-width: 991px) {
+	.main-navigation {
+		width: 100%;
+		position: absolute;
+		z-index: 11;
+		height: 100vh;
+		pointer-events: none;
+		top: 0;
+		left: 0;
+		overflow: hidden;
+	}
+	.main-navigation .menu {
+		position: absolute;
+		z-index: 9;
+		right: 0;
+		top: 0;
+		transform: translateX(120%);
+		width: 475px;
+		max-width: 100vw;
+		padding: 80px 0;
+		height: 100vh;
+		height: calc(var(--vh, 1vh) * 100);
+		overflow-y: auto;
+		box-shadow: 0px 0px 20px 0px rgba(0,0,0,0.1);
+		transition: transform 0.6s ease-out;
+		background: #000000;
+		display: -webkit-flex;
+		display: -moz-flex;
+		display: -ms-flex;
+		display: -o-flex;
+		display: flex;
+		-webkit-flex-direction: column;
+		-moz-flex-direction: column;
+		-ms-flex-direction: column;
+		-o-flex-direction: column;
+		flex-direction: column;
+	}
+	.main-navigation .menu ul {
+		width: 50%;
+		margin-left: auto;
+	}
+	.main-navigation ul ul {
+		display: none;
+		padding-left: 25px;
+	}
+	.main-navigation ul ul.open {
+		display: block;
+	}
+	.menu-item-has-children {
+		position: relative;
+		padding-right: 40px;
+	}
+	.menu-item-has-children:after {
+		content: "";
+		display: block;
+		position: absolute;
+		top: 10px;
+		right: 15px;
+		width: 10px;
+		height: 10px;
+		border-top: 1px solid #000;
+		border-right: 1px solid #000;
+		transform: rotate(135deg);
+	}
+}
+
+/* ===== DESKTOP NAV ===== */
+@media screen and (min-width: 992px) {
+	.menu-toggle {
+		display: none;
+	}
+	.main-navigation .menu {
+		display: -webkit-flex;
+		display: -moz-flex;
+		display: -ms-flex;
+		display: -o-flex;
+		display: flex;
+	}
+	.main-navigation ul ul {
+		position: absolute;
+		top: 100%;
+		left: -999em;
+		z-index: 99999;
+		background-color: #fff;
+		min-width: 200px;
+	}
+}
+
+/* ===== POST NAV ====== */
+
+.comment-navigation ,
+.posts-navigation {
+	display: -webkit-flex;
+	display: -moz-flex;
+	display: -ms-flex;
+	display: -o-flex;
+	display: flex;
+}
